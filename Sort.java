@@ -11,3 +11,10 @@ public class Sort{
 			arr[i]=sc.nextLine();
 		}
 		Arrays.sort(arr);
+		System.out.println("Sorted Array:");
+		for(String s : arr){
+			System.out.println(s);
+		}
+	}
+
+}
